@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Over mij | Sem Jalving</title>
+
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+    <script>
+        try {
+            const opgeslagen = localStorage.getItem('thema');
+            document.documentElement.setAttribute(
+                'data-theme',
+                opgeslagen || 'dark'
+            );
+        } catch (e) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+</head>
+
+<body>
+    <header class="header">
+<nav class="navbar">
+    <a href="Hoofdpagina.html" class="logo">SEM<span>.</span></a>
+
+    <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger-menu"
+        aria-label="Menu openen"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="Hoofdpagina.html">Home</a></li>
+        <li><a href="Kwaliteiten.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+    </ul>
+
+    <button
+        id="themaknop"
+        class="themaknop"
+        aria-label="Wissel tussen licht en donker thema"
+    >
+        🌙
+    </button>
+</nav>
+
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="about-hero-text">
+                
+                <p id="begroeting" class="small-title">Welkom!</p>
+
+                <h1>Welkom!<span>.</span></h1>
+                <p class="small-title">OVER MIJ</p>     
+
+                <p>
+                    Mijn naam is <strong>Sem Jalving</strong>, een enthousiaste
+                    student die graag bezig is met computers!
+                </p>
+
+                <p>
+                    Ik ben erg leergierig en hoop mezelf verder te ontwikkelen
+                    tijdens deze opleiding. Op deze pagina vertel ik meer over
+                    mezelf.
+                </p>
+            </div>
+
+            <div class="about-photo">
+                <div class="photo-placeholder">
+                    SJ
+                </div>
+            </div>
+        </section>
+
+        <section class="section goals-section">
+            <div class="section-title">
+                <p>Korte introductie</p>
+                <h2>Informatie</h2>
+            </div>
+
+            <div class="goals-grid">
+                <div class="goal">
+                    <span>01</span>
+
+                    <h3>Projecten</h3>
+
+                    <p>
+                        Op dit moment ben ik bezig met mijn eerste project:
+                        deze website! Later zal ik hier meer aan toevoegen
+                        en een nieuw project starten.
+                    </p>
+                </div>
+
+                <div class="goal">
+                    <span>02</span>
+
+                    <h3>Skills</h3>
+
+                    <p>
+                        Ik heb een aparte pagina gemaakt waarop ik meer vertel
+                        over mijn kwaliteiten. Deze kun je gemakkelijk
+                        terugvinden op de pagina
+                        <a href="Kwaliteiten.html">Kwaliteiten</a>.
+                    </p>
+                </div>
+
+                <div class="goal">
+                    <span>03</span>
+
+                    <h3>Contact</h3>
+
+                    <p>
+                        Op de pagina <a href="contact.html">Contact</a> kun je
+                        gemakkelijk contact met mij opnemen. Hier vind je mijn
+                        e-mailadres en telefoonnummer.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="section-title">
+                <p>CONTACT</p>
+
+                <h2>Let's connect.</h2>
+
+                <p class="contact-intro">
+                    Heb je een vraag of wil je meer weten over mijn projecten?
+                    Neem gerust contact met mij op.
+                </p>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="contact.html" class="button secondary">
+                    Contactpagina →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sem Jalving — Mijn Portfolio</p>
+
+        <a href="#" id="cookie-reset">Cookie-instellingen</a>
+    </footer>
+
+    <script src="../html/java.js"></script>
+</body>
+</html>

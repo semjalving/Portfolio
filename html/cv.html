@@ -1,0 +1,535 @@
+    <!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CV | Sem Jalving</title>
+
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+   <script>
+    try {
+        const opgeslagen = localStorage.getItem('thema');
+        document.documentElement.setAttribute('data-theme', opgeslagen || 'dark');
+    } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+    }
+</script>
+</head>
+<body class="bg-glow">
+
+    <header class="header">
+<nav class="navbar">
+    <a href="Hoofdpagina.html" class="logo">SEM<span>.</span></a>
+
+    <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger-menu"
+        aria-label="Menu openen"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+        <ul class="nav-links" id="nav-links">
+        <li><a href="Hoofdpagina.html">Home</a></li>
+        <li><a href="Kwaliteiten.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+    </ul>
+
+    <button
+        id="themaknop"
+        class="themaknop"
+        aria-label="Wissel tussen licht en donker thema"
+    >
+        🌙
+    </button>
+</nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <p class="small-title">MIJN PORTFOLIO</p>
+
+                <h1><strong><span>Sem Jalving</span></strong></h1>
+
+                <h2>
+                    Student &amp; toekomstige developer
+                </h2>
+
+                <p class="hero-description">
+                    Ik ben een gemotiveerde student met interesse in
+                    webdevelopment, design en technologie. Op deze pagina
+                    vind je meer over mij, mijn vaardigheden en mijn projecten.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projecten" class="button primary">
+                        Bekijk mijn eigenschappen!
+                    </a>
+
+                    <a href="#contact" class="button secondary">
+                        Neem contact op
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-circle">
+                    JN
+                </div>
+
+                <h3>Sem Jalving</h3>
+
+                <p>Student / Developer</p>
+
+                <div class="availability">
+                    <span></span>
+                    Beschikbaar voor projecten
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="over-mij" class="section">
+
+            <div class="section-title">
+                <p>01 — OVER MIJ</p>
+                <h2>Wie ben ik?</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        Mijn naam is <strong>Sem Jalving</strong> en ik ben
+                        student. Ik vind het interessant om te ontdekken hoe
+                        websites en digitale producten worden gemaakt.
+                    </p>
+
+                    <p>
+                        Ik ben vooral bezig met HTML, CSS en JavaScript.
+                        Tijdens mijn opleiding probeer ik steeds nieuwe
+                        technieken te leren en mijn projecten beter te maken.
+                    </p>
+
+                    <p>
+                        In mijn vrije tijd houd ik mij bezig met technologie,
+                        muziek, games en andere creatieve projecten.
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <div class="info-item">
+                        <span>📍</span>
+                        <div>
+                            <small>Zuid-Beijerland</small>
+                            <strong>Nederland</strong>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>🎓</span>
+                        <div>
+                            <small>Opleiding</small>
+                            <strong>Software Developer</strong>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>💻</span>
+                        <div>
+                            <small>Focus</small>
+                            <strong>Cyber Security</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="opleiding" class="section">
+
+            <div class="section-title">
+                <p>02 — OPLEIDING</p>
+                <h2>Mijn ontwikkeling</h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date">
+                          September  2026 — heden
+                        </span>
+
+                        <h3>Software Developer (bezig)</h3>
+
+                        <h4>Techniek College Rotterdam.</h4>
+
+                        <p>
+                            Op dit moment volg ik een MBO 4 opleiding, tijdens deze opleiding leer ik onder
+                            andere coderen, websites maken en verschillende software fouten oplossen.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                   <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date">
+                            2025 — 2026
+                        </span>
+
+                        <h3>Algemene Militaire Opleiding (afgerond)</h3>
+
+                        <h4>CRSK Woensdrecht</h4>
+
+                        <p>
+                           Opleiding gevolgd bij de Koninklijke Luchtmacht, de algemene militaire opleiding. Ik was in opleiding voor
+                           Onderofficier CIS bij Eindhoven Airport.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date">
+                            2022 — 2024
+                        </span>
+
+                        <h3>VEVA ICT Systems and Devices (afgerond)</h3>
+
+                        <h4>Zadkine/Techniek College Rotterdam.</h4>
+
+                        <p>
+                            Een MBO vooropleiding gevolgd om aan de slag te gaan als militair binnen de ICT,
+                            heb deze succesvol afgerond en tijdens school een leuke stage gehad bij de Koninklijke Lucht & Land macht.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date">
+                            2018 — 2022
+                        </span>
+
+                        <h3>VMBO Kader (afgerond)</h3>
+
+                        <h4>Actieg College Oud-Beijerland.</h4>
+
+                        <p>
+                            Mijn kader diplpoma behaald, deze met zeer goed cijfers afgerond.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <section id="eigenschappen" class="section">
+
+            <div class="section-title">
+                <p>03 — Eigenschappen</p>
+                <h2>Wat zijn mijn beste eigenschappen?</h2>
+            </div>
+
+            <div class="eigenschappen-grid">
+
+
+                <article class="eigenschappen-card">
+
+                    <div class="eigenschappen-image eigenschappen-one">
+                        <img src="../Image/images.jpg" alt="Samenwerken">
+
+                    </div>
+
+                    <div class="eigenschappen-content">
+
+
+                        <h3>Samenwerken</h3>
+
+                        <p>
+                            Samenwerken is een belangrijk onderdeel, het is belangrijk dat je goed kan samenwerken
+                            met de meeste mensen. 
+                        </p>
+
+
+                    </div>
+
+                </article>
+
+
+                <article class="eigenschappen-card">
+
+                    <div class="eigenschappen-image eigenschappen-two">
+                    <img src="../Image/leiderschap-onder-de-loep.webp" alt="Leiderschap">
+
+                    </div>
+
+                    <div class="eigenschappen-content">
+
+                        <h3>Leiderschap</h3>
+
+                        <p>
+                            Ik was hiervoor in opleiding bij Defensie, ik heb hierbij vaak voor de groep moeten staan en vond dit 
+                            erg leuk om te doen. Ik vindt het leuk om opdrachten uit te leggen, en vervolgens uit te voeren. 
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="eigenschappen-card">
+
+                    <div class="eigenschappen-image eigenschappen-three">
+                        <img src="../Image/5227691-doorzettingsvermogen-inspanning-en-motivatie-om-succes-uitdaging-overwinnen-moeilijkheid-en-doel-hard-werken-uithoudingsvermogen-en-oefen-concept-sterke-zakenman-drag-b.jpg" alt="Doorzettingsvermogen">
+
+                    </div>
+
+                    <div class="eigenschappen-content">
+
+                        <h3>Doorzettingsvermogen</h3>
+
+                        <p>
+                           Doorzettingsvermorgen is een belangrijk eigenschap van mij, door wat ik 
+                           hiervoor heb gedaan ben ik mezelf zeker tegen gekomen op dit vlak. Waar ik dacht
+                           dat ik niet verder kon, kwam ik erachter dat mijn energie pas op 50% zat.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="skills" class="section">
+
+            <div class="section-title">
+                <p>04 — Eigenschappen in %</p>
+                <h2>Mijn skills</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <div class="skill-header">
+                        <span>Leiderschap</span>
+                        <span>90%</span>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar" data-width="90%"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-header">
+                        <span>Doorzettingsvermogen</span>
+                        <span>85%</span>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar" data-width="85%"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-header">
+                        <span>Betrouwbaar</span>
+                        <span>100%</span>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar" data-width="65%"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-header">
+                        <span>Samenwerken</span>
+                        <span>75%</span>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar" data-width="75%"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <table class="portfolio-table">
+    <thead>
+        <tr>
+            <th>Onderdeel</th>
+            <th>Beschrijving</th>
+            <th>Niveau</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>HTML & CSS</td>
+            <td>Websites bouwen en vormgeven</td>
+            <td>Gevorderd</td>
+        </tr>
+        <tr>
+            <td>Design</td>
+            <td>Layouts en interfaces ontwerpen</td>
+            <td>Gevorderd</td>
+        </tr>
+        <tr>
+            <td>Projecten</td>
+            <td>Eigen websites en opdrachten</td>
+            <td>Beginner</td>
+        </tr>
+    </tbody>
+</table>
+
+
+
+        <section class="section">
+
+            <div class="section-title">
+                <p>05 — BUITEN SCHOOL</p>
+                <h2>Mijn interesses</h2>
+            </div>
+
+            <div class="interests">
+
+                <div class="interest">
+                    <span>🎮</span>
+                    <h3>Gaming</h3>
+                    <p>Vind het best leuk om games te spelen, op dit moment niet zo erg mee bezig. Maar vooral FIFA en Gta zijn leuke games.</p>
+                </div>
+
+                <div class="interest">
+                    <span>🎵</span>
+                    <h3>Muziek</h3>
+                    <p>Luisteren naar muziek en nieuwe artiesten ontdekken.</p>
+                </div>
+
+                <div class="interest">
+                    <span>💻</span>
+                    <h3>Technologie</h3>
+                    <p>Door mijn vader heb ik wel steeds meer intresse in nieuwe techologie, ook omdat hij hier vaak mee bezig is.</p>
+                </div>
+
+                <div class="interest">
+                    <span>🎨</span>
+                    <h3>Creativiteit</h3>
+                    <p>Nieuwe ideeën bedenken en digitale projecten maken.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="contact" class="contact-section">
+
+            <div class="section-title">
+
+                <p>06 — CONTACT</p>
+
+                <h2>Let's connect.</h2>
+
+                <p class="contact-intro">
+                    Heb je een vraag of wil je meer weten over mijn projecten?
+                    Neem gerust contact met mij op.
+                </p>
+
+            </div>
+
+            <div class="contact-buttons">
+
+                <a href="contact.html" class="button secondary">
+                    Contact Pagina →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+
+        <p>
+            © 2026 Sem Jalving — Mijn Portfolio
+        </p>
+
+                <a href="Hoofdpagina.html">
+            ← Terug naar home
+        </a>
+
+    </footer>
+    <script src="../html/java.js"></script>
+
+    </body>
+    </html>

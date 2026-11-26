@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Sem Jalving</title>
+
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+    <script>
+    try {
+        const opgeslagen = localStorage.getItem('thema');
+        document.documentElement.setAttribute('data-theme', opgeslagen || 'dark');
+    } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+    }
+</script>
+</head>
+
+<body class="bg-glow">
+    <header class="header">
+<nav class="navbar">
+    <a href="Hoofdpagina.html" class="logo">SEM<span>.</span></a>
+
+    <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger-menu"
+        aria-label="Menu openen"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+       <ul class="nav-links" id="nav-links">
+        <li><a href="Hoofdpagina.html">Home</a></li>
+        <li><a href="Kwaliteiten.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+    </ul>
+
+    <button
+        id="themaknop"
+        class="themaknop"
+        aria-label="Wissel tussen licht en donker thema"
+    >
+        🌙
+    </button>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro">
+            <p class="small-title">CONTACT</p>
+
+            <h1>Neem gerust contact op</h1>
+
+            <p>
+                Heb je een vraag, idee of wil je gewoon even kennismaken?
+                Stuur me gerust een berichtje. Ik hoor graag van je!
+            </p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <h2>Contactgegevens</h2>
+
+                <p>
+                    Je kunt mij bereiken via de onderstaande gegevens.
+                </p>
+
+                <div class="info-item">
+                    <span class="icon" aria-hidden="true">✉</span>
+
+                    <div>
+                        <h3>E-mail</h3>
+                        <p>Sem.jalving@upcmail.nl</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="icon" aria-hidden="true">☎</span>
+
+                    <div>
+                        <h3>Telefoon</h3>
+                        <p>06 15 58 34 03</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="icon" aria-hidden="true">⌂</span>
+
+                    <div>
+                        <h3>Locatie</h3>
+                        <p>Schoutsdijk 10, Zuid-Beijerland, 3284 LR</p>
+                    </div>
+                </div>
+            </div>
+
+<form class="contact-form" id="contact-formulier"
+      action="https://formspree.io/f/xyekpaoo" method="POST">
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="naam">Naam</label>
+            <input type="text" id="naam" name="naam" placeholder="Je naam" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="jouw@email.nl" required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="onderwerp">Onderwerp</label>
+        <input type="text" id="onderwerp" name="onderwerp" placeholder="Waar gaat je bericht over?" required>
+    </div>
+
+    <div class="form-group">
+        <label for="bericht">Bericht</label>
+        <textarea id="bericht" name="bericht" rows="6" placeholder="Schrijf hier je bericht..." required></textarea>
+    </div>
+
+    <button type="submit">Verstuur bericht</button>
+
+    <p id="formulier-melding" class="formulier-melding" role="status"></p>
+</form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sem Jalving — Mijn Portfolio</p>
+
+        <a href="Hoofdpagina.html">
+            ← Terug naar home
+        </a>
+    </footer>
+
+    <script src="../html/java.js"></script>
+
+</body>
+</html>

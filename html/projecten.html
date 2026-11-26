@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projecten | Sem Jalving</title>
+
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+    <script>
+    try {
+        const opgeslagen = localStorage.getItem('thema');
+        document.documentElement.setAttribute('data-theme', opgeslagen || 'dark');
+    } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+    }
+</script>
+</head>
+
+<body class="bg-glow">
+    <header class="header">
+<nav class="navbar">
+    <a href="Hoofdpagina.html" class="logo">SEM<span>.</span></a>
+
+    <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger-menu"
+        aria-label="Menu openen"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+       <ul class="nav-links" id="nav-links">
+        <li><a href="Hoofdpagina.html">Home</a></li>
+        <li><a href="Kwaliteiten.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+    </ul>
+
+    <button
+        id="themaknop"
+        class="themaknop"
+        aria-label="Wissel tussen licht en donker thema"
+    >
+        🌙
+    </button>
+    </nav>
+    </header>
+
+    <main class="section">
+
+        <div class="section-title">
+            <p>PROJECTEN</p>
+            <h2>Dit heb ik gemaakt</h2>
+        </div>
+
+        <div class="projecten-filters" role="group" aria-label="Filter projecten">
+            <button type="button" class="filter-knop" data-filter="alle" aria-pressed="true">Alles</button>
+            <button type="button" class="filter-knop" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-knop" data-filter="school" aria-pressed="false">School</button>
+            <button type="button" class="filter-knop" data-filter="overig" aria-pressed="false">Overig</button>
+        </div>
+
+        <div class="projecten-grid">
+
+            <!-- Kopieer een heel <article>-blok voor elk nieuw project -->
+            <article class="project-item" data-categorie="web">
+                <img class="project-afbeelding" src="../image/Schermafbeelding 2026-10-15 113423.png">
+                <div class="project-body">
+                    <p class="project-categorie">WEB</p>
+                    <h3>Portfolio-website</h3>
+                    <p>Mijn persoonlijke website met licht en donker thema, een menu voor mobiel en pagina's over mij, mijn cv en contact.</p>
+                    <ul class="project-tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <div class="project-acties">
+                        <a href="Hoofdpagina.html" class="button primary">Bekijk project</a>
+                        <a href="https://github.com/jouw-gebruikersnaam/jouw-repo" class="button secondary">Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-item" data-categorie="school">
+                <img class="project-afbeelding" src="../Image/Schermafbeelding 2026-10-15 114120.png"> 
+                <div class="project-body">
+                    <p class="project-categorie">SCHOOL</p>
+                    <h3>HTML + CSS + Javascript</h3>
+                    <p>Beschrijf in een of twee zinnen wat je hebt gemaakt, voor welke opdracht en wat jouw rol was.</p>
+                    <ul class="project-tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Javascript</li>
+                    </ul>
+                    <div class="project-acties">
+                        <a href="#" class="button primary">Bekijk project</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-item" data-categorie="school">
+                <IMG class="project-afbeelding" src="../Image/Schermafbeelding 2026-10-16 132936.png">
+                    <div class="project-body">
+                    <p class="project-categorie">SCHOOL</p>
+                    <h3>JavaScript</h3>
+                    <p>Op dit moment ben ik bezig met me eerste game, een Tamagotchi. Een virtueel beestje die je kan opvoeden.
+                    Dit was mijn introductie tot JavaScript.
+                    </p>
+                    <ul class="project-tags">
+                        <li>Ontwerp</li>
+                        <li>CSS</li>
+                        <li>HTML</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="project-acties">
+                        <a href="#" class="button primary">Bekijk project</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="geen-projecten" id="geen-projecten" hidden>Er zijn nog geen projecten in deze categorie.</p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Sem Jalving — Mijn Portfolio</p>
+
+        <a href="Hoofdpagina.html">
+            ← Terug naar home
+        </a>
+    </footer>
+
+    <script src="../html/java.js"></script>
+
+    <script>
+        const filterKnoppen = document.querySelectorAll('.filter-knop');
+        const projecten = document.querySelectorAll('.project-item');
+        const geenProjecten = document.getElementById('geen-projecten');
+
+        filterKnoppen.forEach(function (knop) {
+            knop.addEventListener('click', function () {
+                const gekozen = knop.dataset.filter;
+                let zichtbaar = 0;
+
+                filterKnoppen.forEach(function (k) {
+                    k.setAttribute('aria-pressed', k === knop ? 'true' : 'false');
+                });
+
+                projecten.forEach(function (project) {
+                    const tonen = gekozen === 'alle' || project.dataset.categorie === gekozen;
+                    project.hidden = !tonen;
+                    if (tonen) zichtbaar++;
+                });
+
+                geenProjecten.hidden = zichtbaar > 0;
+            });
+        });
+    </script>
+
+</body>
+</html>

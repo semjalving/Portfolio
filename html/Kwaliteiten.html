@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Over mij | Sem Jalving</title>
+
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+    <script>
+    try {
+        const opgeslagen = localStorage.getItem('thema');
+        document.documentElement.setAttribute('data-theme', opgeslagen || 'dark');
+    } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+    }
+</script>
+</head>
+
+<body class="bg-glow">
+    <header class="header">
+<nav class="navbar">
+    <a href="Hoofdpagina.html" class="logo">SEM<span>.</span></a>
+
+    <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger-menu"
+        aria-label="Menu openen"
+        aria-expanded="false"
+        aria-controls="nav-links"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+       <ul class="nav-links" id="nav-links">
+        <li><a href="Hoofdpagina.html">Home</a></li>
+        <li><a href="Kwaliteiten.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projecten.html">Projecten</a></li>
+    </ul>
+
+    <button
+        id="themaknop"
+        class="themaknop"
+        aria-label="Wissel tussen licht en donker thema"
+    >
+        🌙
+    </button>
+    </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="section-title">
+                <p>01 — WIE BEN IK?</p>
+                <h2>Dit ben ik</h2>
+            </div>
+
+            <div class="about-content">
+                <div>
+                    <p>
+                        Mijn naam is Sem Jalving en ik woon in Zuid-Beijerland.
+                        Ik ben iemand die graag bezig is met
+                        <strong>computers</strong>. Vooral
+                        <strong>websites maken en ontwerpen vind ik leuk</strong>,
+                        maar mijn voorkeur ligt bij radiocommunicatie en
+                        cybersecurity.
+                    </p>
+
+                    <p>
+                        Op school volg ik momenteel de opleiding
+                        <strong>Software Developer</strong>. Hier leer ik onder
+                        andere werken met HTML en CSS. Wat ik leuk vind aan
+                        webdevelopment is dat je iets vanaf nul kunt maken en
+                        uiteindelijk een werkende website hebt.
+                    </p>
+
+                    <p>
+                        Zoals je hiernaast kunt zien, heb ik interesse in
+                        <strong>radiocommunicatie en cybersecurity</strong>.
+                        Na deze opleiding wil ik graag een hbo-opleiding in
+                        cybersecurity afronden. Daarna wil ik aan de slag als
+                        officier bij de Koninklijke Luchtmacht.
+                    </p>
+
+                    <p>
+                        Welke specifieke rol ik daar wil vervullen, weet ik nog
+                        niet zeker, omdat beide vacatures momenteel gesloten
+                        zijn. Ik wil graag solliciteren naar de functie van
+                        <strong>Officier Cyber Security</strong> of
+                        <strong>Officier CIS</strong>.
+                    </p>
+                </div>
+
+                <div class="facts-card">
+                    <h3>Belangrijke informatie over mij!</h3>
+
+                    <div class="fact">
+                        <span>🎂</span>
+                        <p><strong>Leeftijd:</strong> 20 jaar</p>
+                    </div>
+
+                    <div class="fact">
+                        <span>📍</span>
+                        <p>
+                            <strong>Woonplaats:</strong>
+                            Zuid-Beijerland, Zuid-Holland
+                        </p>
+                    </div>
+
+                    <div class="fact">
+                        <span>🎓</span>
+                        <p>
+                            <strong>Opleiding:</strong>
+                            Software Developer
+                        </p>
+                    </div>
+
+                    <div class="fact">
+                        <span>💻</span>
+                        <p>
+                            <strong>Interesses:</strong>
+                            Radiocommunicatie en cybersecurity
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section goals-section">
+            <div class="section-title">
+                <p>MIJN TOEKOMST</p>
+                <h2>Mijn doelen</h2>
+            </div>
+
+            <div class="goals-grid">
+                <div class="goal">
+                    <span>01</span>
+
+                    <h3>Nieuwe dingen leren</h3>
+
+                    <p>
+                        Ik wil mezelf blijven ontwikkelen en steeds beter
+                        worden in programmeren en webdevelopment.
+                    </p>
+                </div>
+
+                <div class="goal">
+                    <span>02</span>
+
+                    <h3>Ervaring opdoen</h3>
+
+                    <p>
+                        Ik wil door projecten en stages meer
+                        praktijkervaring opdoen.
+                    </p>
+                </div>
+
+                <div class="goal">
+                    <span>03</span>
+
+                    <h3>Creatieve projecten maken</h3>
+
+                    <p>
+                        Ik wil websites en andere digitale projecten maken
+                        waarin ik mijn eigen ideeën kan verwerken.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <p>02 — MIJN INTERESSES</p>
+                <h2>Wat vind ik leuk?</h2>
+            </div>
+
+            <div class="interests">
+                <div class="interest">
+                    <span>🏃</span>
+
+                    <h3>Hardlopen</h3>
+
+                    <p>
+                        In mijn vrije tijd ga ik graag hardlopen.
+                        Vooral langere afstanden vind ik leuk om te lopen!
+                    </p>
+                </div>
+
+                <div class="interest">
+                    <span>🎵</span>
+
+                    <h3>Muziek</h3>
+
+                    <p>
+                        Muziek is een belangrijk onderdeel van mijn vrije tijd.
+                        Het liefst luister ik de hele dag naar muziek met mijn
+                        oortjes in. Mijn favoriete artiesten zijn Kevin en Jack.
+                    </p>
+                </div>
+
+                <div class="interest">
+                    <span>🍳</span>
+
+                    <h3>Koken</h3>
+
+                    <p>
+                        Koken is ook een hobby van me. Ik doe het nog niet zo
+                        lang, maar vind het erg leuk om nieuwe dingen te leren
+                        en zelf gerechten te maken.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="projecten">
+    <div class="section-title">
+        <p>03 — HUIDIGE PROJECTEN</p>
+        <h2>Waar werk ik nu aan?</h2>
+    </div>
+
+    <div class="projecten-lijst">
+
+        <article class="project-card" data-deadline="2026-10-18T23:59:00">
+            <h3>Portfolio website</h3>
+
+            <p class="project-tekst">
+                Mijn eerste project is deze website. Ik werk er nog aan
+                en voeg steeds nieuwe onderdelen toe.
+            </p>
+
+            <p class="countdown-label">
+                Inleverdatum: <strong class="deadline-tekst"></strong>
+            </p>
+
+            <div class="countdown" role="timer">
+                <div class="countdown-item"><span class="cd-dagen">0</span><small>dagen</small></div>
+                <div class="countdown-item"><span class="cd-uren">00</span><small>uren</small></div>
+                <div class="countdown-item"><span class="cd-minuten">00</span><small>minuten</small></div>
+                <div class="countdown-item"><span class="cd-seconden">00</span><small>seconden</small></div>
+            </div>
+
+            <p class="countdown-melding"></p>
+                <a href="projecten.html"
+                class="button primary project-knop"
+                target="_blank"
+                rel="noopener">
+                Bekijk hier het project →
+                </a>
+        </article>
+
+          <article class="project-card" data-deadline="2026-10-20T23:59:00">
+            <h3>JavaScript toevoegen aan Portfolio Website</h3>
+
+            <p class="project-tekst">
+                Vervolg Portfolio website. Ik ben nu bezig met verschillende javascript functies en het toevoegen van een donker thema.
+            </p>
+
+            <p class="countdown-label">
+                Inleverdatum: <strong class="deadline-tekst"></strong>
+            </p>
+
+            <div class="countdown" role="timer">
+                <div class="countdown-item"><span class="cd-dagen">0</span><small>dagen</small></div>
+                <div class="countdown-item"><span class="cd-uren">00</span><small>uren</small></div>
+                <div class="countdown-item"><span class="cd-minuten">00</span><small>minuten</small></div>
+                <div class="countdown-item"><span class="cd-seconden">00</span><small>seconden</small></div>
+            </div>
+
+            <p class="countdown-melding"></p>
+            <a href="projecten.html"
+                class="button primary project-knop"
+                target="_blank"
+                rel="noopener">
+                Bekijk hier de voortgang van het project. →
+                </a>
+        </article>
+
+
+         <article class="project-card" data-deadline="2026-11-10T23:59:00">
+            <h3>Tamagotchi Project - Javascript</h3>
+
+            <p class="project-tekst">
+                Bezig met een nieuw soort coderen, Javascript. Hiermee kan ik games maken, in dit project heb ik een eigen virtueel wezen gemaakt.
+            </p>
+
+            <p class="countdown-label">
+                Inleverdatum: <strong class="deadline-tekst"></strong>
+            </p>
+
+            <div class="countdown" role="timer">
+                <div class="countdown-item"><span class="cd-dagen">0</span><small>dagen</small></div>
+                <div class="countdown-item"><span class="cd-uren">00</span><small>uren</small></div>
+                <div class="countdown-item"><span class="cd-minuten">00</span><small>minuten</small></div>
+                <div class="countdown-item"><span class="cd-seconden">00</span><small>seconden</small></div>
+            </div>
+
+            <p class="countdown-melding"></p>
+            <a href="projecten.html"
+                class="button primary project-knop"
+                target="_blank"
+                rel="noopener">
+                Bekijk hier de voortgang van het project. →
+                </a>
+        </article>
+    </div>
+</section>
+
+        <section class="about-cta">
+            <p class="small-title">NOG NIET UITGELEZEN?</p>
+
+            <h2>Bekijk mijn CV!</h2>
+
+            <a href="cv.html" class="button primary">
+                Bekijk CV →
+            </a>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="section-title">
+                <p>CONTACT</p>
+
+                <h2>Let's connect.</h2>
+
+                <p class="contact-intro">
+                    Heb je een vraag of wil je meer weten over mijn projecten?
+                    Neem gerust contact met mij op.
+                </p>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="contact.html" class="button secondary">
+                    Contactpagina →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sem Jalving — Mijn Portfolio</p>
+
+        <a href="Hoofdpagina.html">
+            ← Terug naar home
+        </a>
+    </footer>
+
+    <script src="../html/java.js"></script>
+
+</body>
+</html>
